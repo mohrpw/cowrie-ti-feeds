@@ -1,5 +1,5 @@
 ; Cowrie-TI Automated RPZ Blocklist (TLP:CLEAR)
 ; Aging policy: 30 days from last_seen
 $TTL 300
-@ IN SOA localhost. root.localhost. 2026120318 3600 900 604800 300
+@ IN SOA localhost. root.localhost. 2026120319 3600 900 604800 300
 @ IN NS localhost.
