@@ -5,12 +5,12 @@
     "rpz_domains": 30,
     "sha256": 90
   },
-  "content_sha256": "3ed9529dd19f8dd2d8a50cef50eac0433cf354d745ead280c6a3d044711cd535",
+  "content_sha256": "cfd23c07b4cc2747692fd2bee15f6fdd7b2b1fd45e60b28696efd7ddcd42ca41",
   "counts": {
     "c2_ips": 3,
     "dropper_urls": 11,
     "rpz_domains": 0,
-    "sha256": 30
+    "sha256": 31
   },
   "dry_run": false,
   "files": {
@@ -24,14 +24,14 @@
     },
     "rpz.zone": {
       "entries": 0,
-      "sha256": "c9e565b0358350320167e4a68c8799297fbf7a07f331df2714d16b5a769aaf75"
+      "sha256": "9613ae88d0166c8df8df3defd2000ac4df73aba52c1819af9815ce8ef9dae93a"
     },
     "sha256.txt": {
-      "entries": 30,
-      "sha256": "77ef2dc190d0a169478bf9611aa54930ed3eb49e958e1afe3212a979865eb567"
+      "entries": 31,
+      "sha256": "0384ab11aa07ffc1a94eee4757adb4c538638ed963947232a21ea3d611d14e97"
     }
   },
-  "generated_at": "2026-12-03T16:50:09.531128+00:00",
+  "generated_at": "2026-12-03T17:11:09.876834+00:00",
   "schema_version": 1,
   "tlp": "TLP:CLEAR"
 }
