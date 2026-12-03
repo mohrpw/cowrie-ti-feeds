@@ -1,0 +1,37 @@
+{
+  "aging_days": {
+    "c2_ips": 14,
+    "dropper_urls": 14,
+    "rpz_domains": 30,
+    "sha256": 90
+  },
+  "content_sha256": "c4d15de8ef0894956b35b786931a5c3cd9418b4362df38a46722360ef8d3878b",
+  "counts": {
+    "c2_ips": 3,
+    "dropper_urls": 10,
+    "rpz_domains": 0,
+    "sha256": 27
+  },
+  "dry_run": false,
+  "files": {
+    "c2_ips.txt": {
+      "entries": 3,
+      "sha256": "def4fdf38d35693427baad481519661bdd7d3fddc4ab31e2600fd23bae37f478"
+    },
+    "dropper_urls.txt": {
+      "entries": 10,
+      "sha256": "cd523ef145da6fce972e999542de92eb405031352499983cfabee06d650daa00"
+    },
+    "rpz.zone": {
+      "entries": 0,
+      "sha256": "c9e565b0358350320167e4a68c8799297fbf7a07f331df2714d16b5a769aaf75"
+    },
+    "sha256.txt": {
+      "entries": 27,
+      "sha256": "98f6bfdad0ee383fdf4288c72aa6f4a64a19ff748c9c807e1b870877cfeba058"
+    }
+  },
+  "generated_at": "2026-12-03T16:08:17.719831+00:00",
+  "schema_version": 1,
+  "tlp": "TLP:CLEAR"
+}
